@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blackvector"
+version = "0.1.0"
+description = "A Linux host-based intrusion detection and security monitoring platform."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [
+    { name = "Bandrews151" }
+]
+dependencies = [
+    "psutil>=6.0,<8.0",
+    "PyYAML>=6.0,<7.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<10.0",
+    "ruff>=0.11,<1.0"
+]
+
+[project.scripts]
+blackvector = "blackvector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["blackvector*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP"
+]

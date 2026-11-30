@@ -1,0 +1,31 @@
+application:
+  name: BlackVector
+  version: 0.1.0
+  log_level: INFO
+
+database:
+  path: data/blackvector.db
+
+monitoring:
+  authentication:
+    enabled: true
+    log_sources:
+      - /var/log/auth.log
+
+  file_integrity:
+    enabled: true
+    hash_algorithm: sha256
+    scan_interval: 300
+    monitored_paths:
+      - /etc
+
+  system:
+    enabled: true
+    process_monitoring: true
+    network_monitoring: true
+    user_monitoring: true
+
+web:
+  enabled: false
+  host: 127.0.0.1
+  port: 5000

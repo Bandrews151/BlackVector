@@ -1,0 +1,46 @@
+rules:
+  - id: BV-001
+    name: Repeated Authentication Failures
+    description: Detects repeated failed authentication attempts.
+    severity: HIGH
+    enabled: true
+    threshold: 5
+    window_seconds: 300
+
+  - id: BV-002
+    name: Successful Login After Repeated Failures
+    description: Detects a successful login following repeated failures.
+    severity: HIGH
+    enabled: true
+    threshold: 3
+    window_seconds: 300
+
+  - id: BV-003
+    name: New Local User Detected
+    description: Detects newly created local user accounts.
+    severity: HIGH
+    enabled: true
+
+  - id: BV-004
+    name: Unexpected Privileged Group Membership
+    description: Detects unexpected membership in privileged groups.
+    severity: CRITICAL
+    enabled: true
+
+  - id: BV-005
+    name: Monitored File Modified
+    description: Detects modifications to monitored files.
+    severity: HIGH
+    enabled: true
+
+  - id: BV-006
+    name: Monitored File Deleted
+    description: Detects deletion of monitored files.
+    severity: HIGH
+    enabled: true
+
+  - id: BV-007
+    name: New Listening Network Port
+    description: Detects newly opened listening network ports.
+    severity: MEDIUM
+    enabled: true
