@@ -1,6 +1,6 @@
 # BlackVector
 
-**(README.md Will Be Updated When BlackVector is Complete/Released) 
+**(README.md Will Be Updated When BlackVector is Complete/Released) -- 
 Linux Host-Based Intrusion Detection & Security Monitoring**
 
 BlackVector is a Python-based host security monitoring platform designed to identify suspicious activity, monitor system integrity, and provide actionable security visibility on Linux systems.
