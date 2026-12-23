@@ -88,6 +88,9 @@ CREATE INDEX IF NOT EXISTS idx_authentication_events_username
 CREATE INDEX IF NOT EXISTS idx_authentication_events_occurred_at
     ON authentication_events(occurred_at);
 
+CREATE INDEX IF NOT EXISTS idx_authentication_events_type_time
+    ON authentication_events(event_type, occurred_at);
+
 CREATE INDEX IF NOT EXISTS idx_file_integrity_events_detected_at
     ON file_integrity_events(detected_at);
 
